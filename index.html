@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Aspireya Career Counselling onboarding form for personalized AI-powered career guidance."
+    />
+    <title>Aspireya Career Counselling | Onboarding</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="brand-panel" aria-label="Aspireya Career Counselling">
+        <div class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" role="img">
+            <path d="M32 7 55 51H9L32 7Z" />
+            <path d="M32 22 43 44H21l11-22Z" />
+            <circle cx="32" cy="46" r="5" />
+          </svg>
+        </div>
+        <div>
+          <p class="brand-name">Aspireya Career Counselling</p>
+          <h1>Start Your Career Journey with Aspireya</h1>
+          <p class="subtitle">Get personalized AI-powered career guidance</p>
+        </div>
+      </section>
+
+      <section class="form-card" aria-labelledby="form-title">
+        <div class="progress-wrap" aria-label="Form completion">
+          <div class="progress-copy">
+            <span id="progressText">0% complete</span>
+            <span>7 steps</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-bar" id="progressBar"></div>
+          </div>
+        </div>
+
+        <form id="onboardingForm" novalidate>
+          <h2 id="form-title">Career Counselling Onboarding</h2>
+
+          <div class="field-grid">
+            <label class="field">
+              <span>
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm7 8a7 7 0 0 0-14 0" />
+                </svg>
+                Full Name
+              </span>
+              <input
+                type="text"
+                name="fullName"
+                placeholder="Enter your full name"
+                autocomplete="name"
+                required
+                minlength="2"
+              />
+              <small class="error"></small>
+            </label>
+
+            <label class="field">
+              <span>
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.35 1.9.66 2.8a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.31 1.84.53 2.8.66A2 2 0 0 1 22 16.92Z" />
+                </svg>
+                Contact Number
+              </span>
+              <div class="phone-row">
+                <select name="countryCode" aria-label="Country code" required>
+                  <option value="+91">+91 India</option>
+                  <option value="+1">+1 USA/Canada</option>
+                  <option value="+44">+44 UK</option>
+                  <option value="+61">+61 Australia</option>
+                  <option value="+971">+971 UAE</option>
+                  <option value="+65">+65 Singapore</option>
+                </select>
+                <input
+                  type="tel"
+                  name="contactNumber"
+                  inputmode="numeric"
+                  placeholder="9876543210"
+                  autocomplete="tel-national"
+                  required
+                  pattern="\\d{7,15}"
+                />
+              </div>
+              <small class="error"></small>
+            </label>
+
+            <label class="field">
+              <span>
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M4 4h16v16H4V4Zm0 3 8 6 8-6" />
+                </svg>
+                Email Address
+              </span>
+              <input
+                type="email"
+

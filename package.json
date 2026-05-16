@@ -1,0 +1,20 @@
+{
+  "name": "aspireya-onboarding-form",
+  "version": "1.0.0",
+  "description": "Responsive onboarding form for Aspireya Career Counselling with a Node and SQLite backend.",
+  "type": "module",
+  "scripts": {
+    "start": "node server/server.mjs",
+    "dev": "node --watch server/server.mjs"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "keywords": [
+    "career-counselling",
+    "onboarding",
+    "sqlite",
+    "frontend"
+  ],
+  "license": "MIT"
+}
